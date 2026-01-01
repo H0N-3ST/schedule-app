@@ -1,0 +1,4 @@
+TKT#,PO#,Customer,Description,Run Time,Approval Date,Standard Turn Date,Machine,Press Date,Start Time,SKUs,SKU Details,Category,Proof,Proof Sent,Plates/Sleeves,Plates PO,Tooling,Tooling PO,Ship,Status
+1123,0541,wes,fake,6,2025-12-02,2025-12-23,2510,2025-12-25 08:00,08:00,1,wg100|50000|na,RRNC,,,,,,,,Planned
+11234,56465456,wes,fake2,8,2025-12-09,2025-12-30,2510,2025-12-23 00:00,00:00,5,wg100|50000|;;wg101|50000|;;wg102|500000|;;wg103|500000|;;WG104|50000|,RRNC,,,,,,,,Planned
+1321323,6546,WES,FFBBF,9,2025-12-17,2026-01-07,1608,2025-12-21 08:00,08:00,6,,RRNC,,,,,,,,Planned
